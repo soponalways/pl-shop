@@ -23,11 +23,13 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <header>
+        <header className="bg-gray-100">
           <Navbar></Navbar>
         </header>
         <main>
-          {children}
+          <div className="container mx-auto p-3">
+            {children}
+          </div>
         </main>
         <footer>
 

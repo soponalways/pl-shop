@@ -9,8 +9,7 @@ export async function POST(req) {
             return new Response(JSON.stringify({ message: "Missing fields" }), { status: 400 });
         }
 
-        const usersCollection = await dbConncect(collections.users)
-
+        const usersCollection = await dbConncect(collections.users); 
         const existingUser = await usersCollection.findOne({ email });
         if (existingUser) {
             return new Response(JSON.stringify({ message: "User already exists" }), { status: 400 });

@@ -7,6 +7,8 @@ export const collections = {
     products: "Products", 
 }
 
-export default async function dbConncect({collectionName}) {
-  return await clientPromise.db("PL_Shop").collection(collectionName)
+export default async function dbConncect(collectionName) {
+    const client = await clientPromise; 
+    const collection = client.db("PL_Shop").collection(collectionName)
+  return collection; 
 }

@@ -1,4 +1,4 @@
-import dbConncect, { collections } from "@/app/lib/dbConncect";
+import dbConncect, { collections } from "@/lib/dbConncect";
 import bcrypt from "bcrypt";
 
 export async function POST(req) {

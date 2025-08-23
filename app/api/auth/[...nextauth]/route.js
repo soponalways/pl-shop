@@ -3,8 +3,8 @@ import GoogleProvider from "next-auth/providers/google";
 import CredentialsProvider from "next-auth/providers/credentials";
 import { MongoDBAdapter } from "@next-auth/mongodb-adapter";
 import bcrypt from "bcrypt";
-import dbConncect, { collections } from "@/app/lib/dbConncect";
-import clientPromise from "@/app/lib/mongodb";
+import dbConncect, { collections } from "@/lib/dbConncect";
+import clientPromise from "@/lib/mongodb";
 
 const handler = NextAuth({
     adapter: MongoDBAdapter(clientPromise),

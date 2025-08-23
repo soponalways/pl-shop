@@ -2,10 +2,11 @@ import React from 'react'
 import TableRow from './components/TableRow';
 
 export default async function ProductsPage() {
-  const res = await fetch(`${process.env.SERVER_URL}/api/products`,{
+  const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/api/products`,{
     method: "GET", 
     "content-type": "application/json"
-  } ); 
+  }
+ ); 
   const data = await res.json(); 
   return (
     <div>

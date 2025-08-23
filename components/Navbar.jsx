@@ -17,7 +17,7 @@ export const ListItems = ({className}) => {
             <Link href={'/products'}>Products</Link>
         </li>
         <li className={classes}>
-            <Link href={'/add-products'}>Add Product</Link>
+            <Link href={'/dashboard/add-product'}>Add Product</Link>
         </li>
     </>
 }; 

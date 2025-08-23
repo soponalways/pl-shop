@@ -15,7 +15,6 @@ export default function Login_button({ classes }) {
     }
     return (
         <>
-            <span className="lg:mr-4">Not signed in</span> <br />
             <button className={classes} onClick={() => redirect('/login')}>Sign in</button>
         </>
     )

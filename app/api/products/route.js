@@ -1,4 +1,5 @@
 import dbConncect, { collections } from "@/lib/dbConncect";
+import { revalidatePath } from "next/cache";
 
 export async function GET() {
     try {
@@ -39,6 +40,7 @@ export async function POST(req) {
 
         const productsCollection = await dbConncect(collections.products); 
         const result = await productsCollection.insertOne(newProduct);
+        revalidatePath('/products')
 
         return new Response(JSON.stringify({ message: "Product added", productId: result.insertedId }), { status: 201 });
     } catch (err) {

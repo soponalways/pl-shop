@@ -26,29 +26,28 @@ export default function addProductPage() {
     const handleSubmit = async (e) => {
         e.preventDefault();
 
-        console.log(process.env.NEXT_PUBLIC_SERVER_URL)
-        // const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/api/products`, {
-        //     method: "POST",
-        //     headers: { "Content-Type": "application/json" },
-        //     body: JSON.stringify(form),
-        // });
+        const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/api/products`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(form),
+        });
 
-        // const data = await res.json();
-        // setMessage(data.message);
-        // toast(data.message)
+        const data = await res.json();
+        setMessage(data.message);
+        toast(data.message)
 
-        // if (res.ok) {
-        //     setForm({
-        //         name: "",
-        //         description: "",
-        //         price: "",
-        //         category: "",
-        //         brand: "",
-        //         productType: "",
-        //         stockQuantity: "",
-        //         countryOrigin: "",
-        //     });
-        // }
+        if (res.ok) {
+            setForm({
+                name: "",
+                description: "",
+                price: "",
+                category: "",
+                brand: "",
+                productType: "",
+                stockQuantity: "",
+                countryOrigin: "",
+            });
+        }
     };
     return (
         <div>

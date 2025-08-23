@@ -4,7 +4,6 @@ import { redirect } from "next/navigation";
 
 export default function Login_button({ classes }) {
     const { data: session } = useSession(); 
-    console.log("user Session ", session)
     if (session) {
         return (
             <>

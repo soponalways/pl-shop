@@ -16,6 +16,9 @@ export const ListItems = ({className}) => {
         <li className={classes}>
             <Link href={'/products'}>Products</Link>
         </li>
+        <li className={classes}>
+            <Link href={'/add-products'}>Add Product</Link>
+        </li>
     </>
 }; 
 // Login Register Button are here

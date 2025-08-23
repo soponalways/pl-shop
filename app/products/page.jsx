@@ -7,7 +7,6 @@ export default async function ProductsPage() {
     "content-type": "application/json"
   } ); 
   const data = await res.json(); 
-  console.log("Response on Products page", data)
   return (
     <div>
 

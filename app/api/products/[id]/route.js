@@ -3,7 +3,7 @@ import { ObjectId } from "mongodb";
 
 export async function GET(req, { params }) {
     try {
-        const { id } = params;
+        const { id } =await params;
 
         // validate ID
         if (!ObjectId.isValid(id)) {

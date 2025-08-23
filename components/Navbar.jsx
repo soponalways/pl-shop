@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 import HandleSideBarOnMobaile from './HandleSideBarOnMobaile'
+import Login_button from './LoginButton';
 
 // All list items
 export const ListItems = ({className}) => {
@@ -22,7 +23,7 @@ export const LoginRegister = ({className}) => {
     const classes = `flex bg-gray-200 px-2 md:px-3 lg:px-4 py-1 md:py-2 rounded-xl md:rounded-2xl hover:bg-gray-400 cursor-pointer ${className}`
     return (
         <>
-            <button className={classes}>Log in</button>
+            <Login_button classes={classes} />
         </>
     )
 }

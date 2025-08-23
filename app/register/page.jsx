@@ -1,4 +1,6 @@
 "use client";
+import { signIn } from "next-auth/react";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { useState } from "react";
 import { toast } from "react-toastify";
@@ -54,6 +56,14 @@ export default function RegisterPage() {
                 />
                 <button type="submit" className="bg-gray-300 hover:bg-gray-400 cursor-pointer rounded-xl md:rounded-2xl py-2">Register</button>
             </form>
+            <div className="mt-4">
+                <button onClick={() => signIn("google")} className="bg-red-600 text-white py-2 w-full rounded-xl cursor-pointer md:rounded-2xl">
+                    Continue with Google
+                </button>
+            </div>
+
+            <p className="py-2">Already have an account Please <Link href={'/register'} className="underline text-blue-600 ">Login </Link></p>
+
             {message && <p className="mt-3">{message}</p>}
         </div>
     );

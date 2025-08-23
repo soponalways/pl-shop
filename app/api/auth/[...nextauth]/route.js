@@ -6,7 +6,7 @@ import bcrypt from "bcrypt";
 import dbConncect, { collections } from "@/lib/dbConncect";
 import clientPromise from "@/lib/mongodb";
 
-const handler = NextAuth({
+export const authOptions = {
     adapter: MongoDBAdapter(clientPromise),
 
     providers: [
@@ -48,6 +48,8 @@ const handler = NextAuth({
             return session;
         },
     },
-});
+}
+
+const handler = NextAuth(authOptions);
 
 export { handler as GET, handler as POST };
